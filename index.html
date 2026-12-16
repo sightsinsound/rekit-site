@@ -356,6 +356,9 @@
 
   footer { padding: 48px 0 56px; color: var(--dim); font-size: 13px; }
   footer .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 28px; }
+  footer .wrap.more { display: block; border-top: 0; padding-top: 0; margin-bottom: 14px; color: var(--muted); }
+  footer .wrap.more a { color: var(--text); text-decoration: none; }
+  footer .wrap.more a:hover { text-decoration: underline; }
 
   @media (max-width: 920px) {
     nav.top ul { display: none; }
@@ -395,6 +398,7 @@
       <li><a href="#compare">vs. Convert Drums</a></li>
       <li><a href="#accuracy">Accuracy</a></li>
       <li><a href="#faq">FAQ</a></li>
+      <li><a href="https://gitterhubbb.github.io/">More tools</a></li>
     </ul>
     <a class="btn btn-primary" href="https://sightsound.gumroad.com/l/rekit">Buy Rekit</a>
   </div>
@@ -750,6 +754,7 @@
 </section>
 
 <footer>
+  <div class="wrap more">More tools from <a href="https://gitterhubbb.github.io/">Sights Sound</a>: <a href="https://gitterhubbb.github.io/arrangement-labeler-site/">Arrangement Labeler</a> · <a href="https://gitterhubbb.github.io/mixref-site/">MixRef</a></div>
   <div class="wrap">
     <span><span class="grad-text" style="font-weight:800;letter-spacing:.02em">REKIT</span> &nbsp;&copy; 2026</span>
     <span>Ableton, Live and Max for Live are trademarks of Ableton AG. Rekit is not affiliated with or endorsed by Ableton.</span>
